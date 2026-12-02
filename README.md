@@ -13,7 +13,7 @@ An unofficial plugin for [MCreator](https://mcreator.net/) allowing you to get v
 * Is chunk modified
 
 ## Important Information
-* This plugin supports NeoForge 1.21.1, 26.1.2 and Fabric 26.1.2
+* This plugin supports NeoForge 1.21.1, 26.1.2, 26.3 and Fabric 26.1.2, 26.3
 * You need to use MCreator 2026.2
 
 ## Downloads/Install Instructions

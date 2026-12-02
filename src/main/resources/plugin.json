@@ -1,7 +1,8 @@
 {
   "id": "chunk-manager",
   "supportedversions": [
-    2026002
+    2026002,
+    2026003
   ],
   "info": {
     "name": "Chunk Manager",

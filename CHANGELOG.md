@@ -1,6 +1,10 @@
 # Changelog
 
-# 1.6
+## 1.6.1
+- Added support for MCreator 2026.3
+- Added support for Fabric and NeoForge 26.3
+
+## 1.6
 - Removed support for Fabric and NF 1.21.8
 - [Bugfix] Force load chunk procedure block did not have a code template
 
